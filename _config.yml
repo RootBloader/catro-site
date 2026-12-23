@@ -1,0 +1,4 @@
+title: Catro
+description: A video player for iPhone, iPad, Mac and Apple TV.
+theme: jekyll-theme-primer
+exclude: [README.md, CHANGELOG.md]
